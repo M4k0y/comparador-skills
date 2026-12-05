@@ -178,7 +178,7 @@ export function formatear(resumenes, ancho = 28) {
   const w0 = Math.max(...etiquetas.map((e) => e.length));
   const pad = (t, n) => t + ' '.repeat(Math.max(0, n - [...t].length));
   const L = [];
-  L.push(pad('', w0) + '  ' + resumenes.map((r) => pad(cortar(r.repo, ancho), ancho)).join('  '));
+  L.push((pad('', w0) + '  ' + resumenes.map((r) => pad(cortar(r.repo, ancho), ancho)).join('  ')).trimEnd());
   etiquetas.forEach((e, i) => {
     L.push(pad(e, w0) + '  ' + filas.map((f) => pad(cortar(f[i][1], ancho), ancho)).join('  ').trimEnd());
   });
