@@ -1,0 +1,13 @@
+{
+  "name": "comparador-skills",
+  "version": "0.1.0",
+  "description": "Compara repos de GitHub con skills (SKILL.md): licencia, actividad, herramientas que piden y scripts. Sin dependencias.",
+  "type": "module",
+  "bin": { "comparador-skills": "bin/comparador-skills.js" },
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/M4k0y/comparador-skills.git" },
+  "license": "MIT",
+  "keywords": ["claude", "skills", "skill.md", "github", "cli", "español"]
+}
